@@ -38,9 +38,9 @@ export interface Certification {
 
 export const PROFILE = {
   name: 'Abdenour Tararbit',
-  role: 'Développeur full-stack, spécialisé front-end',
+  role: 'Développeur full-stack',
   intro:
-    "Ingénieur en informatique à Alger. Je conçois des interfaces web et mobiles pour des applications métier en production : télépaiement, files d'attente, supervision terrain et gestion de laboratoire.",
+    "Ingénieur en informatique à Alger. Je conçois et développe des applications web et mobiles, de l'interface aux APIs, pour des besoins métier en production : télépaiement, files d'attente, supervision terrain et gestion de laboratoire.",
   /** Pour afficher votre photo : placez-la dans le dossier `public/` (ex. public/photo.jpg) puis écrivez 'photo.jpg'. */
   photo: '' as string,
   initials: 'AT',
@@ -96,7 +96,7 @@ export const PROJECTS: Project[] = [
   },
   {
     name: 'Tatbiq Terrain', category: 'web', domain: "Suivi des branchements d'eau potable", stackSummary: 'JavaScript, Node.js, SQLite',
-    description: "Application de saisie guidée pour les chantiers de raccordement, avec un moteur qui compare les ressources affectées aux standards du cahier des charges. Livrée sous forme d'exécutable Windows autonome, utilisable sans installation.",
+    description: "Application web pour le suivi des branchements d'eau potable sur le terrain : saisie des données par les agents, génération de rapports PDF et Excel, et synchronisation avec la base centrale.",
     stack: ['JavaScript', 'HTML/CSS', 'Node.js', 'SQLite'],
   },
   {
